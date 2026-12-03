@@ -10,9 +10,7 @@ def s(c):
  r=list(dict.fromkeys(x for t in u if L&{y.lower() for y in W(t)} for x in W(t) if x!='I' and x[0].isupper()))
  g=list(dict.fromkeys(x for x in w if x!='I' and x[0].isupper()))
  q=n+', '+M[O.index(c['mood'])].split()[0]+(' '+' '.join(r) if r else '')+' again'
- e=['today','now','always'];i=0
- while p and [x.lower() for x in W(q)]==[x.lower() for x in W(p[-1])]:
-  q+=' '+e[i%3];i+=1
+ while p and [x.lower() for x in W(q)]==[x.lower() for x in W(p[-1])]:q+=' again'
  return {'reply':q,'remember':['met '+x for x in g[:10]]}
 os.makedirs('/output',exist_ok=True)
 for f in glob.glob('/input/*.in'):
