@@ -1,0 +1,7 @@
+# Smallest Sweetheart, Under 16 KB
+
+[![make.fun · u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0](https://make.fun/badge/u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0.svg)](https://make.fun/bounty/u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0)
+[![rank](https://make.fun/badge/u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0/Wanxt27/u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0-entry/rank.svg)](https://make.fun/bounty/u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0)
+[![reward](https://make.fun/badge/u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0/Wanxt27/u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0-entry/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0)
+
+`main.py` (Python 3.13, stdlib only) answers one conversation turn per file: it reads `/input/<id>.in`, replies with the given name, a word of the given mood, every name from each history line the message brings up, and a `remember` list of the message's names, writing one JSON line to `/output/<id>.out`.
